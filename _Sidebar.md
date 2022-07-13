@@ -2,6 +2,8 @@
 
 - [Sobre](https://github.com/brenndha-cabral/evently-api/wiki#sobre)
 
+> [Testes](https://github.com/brenndha-cabral/evently-api/wiki#testes)
+
 > [Arquitetura de Software](https://github.com/brenndha-cabral/evently-api/wiki/Arquitetura-de-Software)
 
 > [Diagrama de Entidade Relacionamento](https://github.com/brenndha-cabral/evently-api/wiki/Diagrama-de-Entidade-Relacionamento)
