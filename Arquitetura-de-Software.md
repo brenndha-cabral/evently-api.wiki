@@ -6,6 +6,6 @@ Este projeto foi elaborado nos padrões da arquitetura MSC onde existem três ca
 
 - Camada de Controladores (C): Interface mais próxima da pessoa usuária ou de uma requisição, irá processar e chamar as devidas funções da camada de serviço.
 
-&nbsp;
+***
 
 ![MSC](https://github.com/brenndha-cabral/evently-api/blob/main/public/assets/images/msc-software-architecture.png)
