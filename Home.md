@@ -9,5 +9,7 @@ Esta aplicação tem como objetivo gerenciar eventos, onde o propósito é que a
  - Para acessar a API, é necessário que a pessoa usuária faça login com suas credencias e isso será autenticado e autorizado via JWT com a geração de token.
  - É possível também que a pessoa usuária possa se cadastrar e utilizar a API, gerando um token.
 
+***
+
 ![Ilustração de pessoas se cumprimentando](https://github.com/brenndha-cabral/evently-api/blob/main/public/assets/images/banner-fundo.png)
 
