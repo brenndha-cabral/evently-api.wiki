@@ -1,6 +1,6 @@
 # Projeto API de Eventos :ticket:
 
-<h2>Sobre</h2>
+<h2 id="sobre">Sobre</h2>
 
 Esta aplicação tem como objetivo gerenciar eventos, onde o propósito é que as pessoas possam utilizar para buscar e comprar ingressos para eventos de empresas e universidades :performing_arts:
 
