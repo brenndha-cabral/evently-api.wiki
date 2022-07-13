@@ -1,0 +1,1 @@
+**2022, [Brenndha Cabral](https://www.linkedin.com/in/brenndhacabral/) | Todos os direitos reservados 💚**
